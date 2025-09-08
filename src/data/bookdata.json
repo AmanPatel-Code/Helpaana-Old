@@ -1,0 +1,52 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "image": "image(1).jpeg",
+            "title": "Book1",
+            "price": 300
+        },
+        {
+            "id": 2,
+            "image": "image(1).jpeg",
+            "title": "Book2",
+            "price": 400
+        },
+        {
+            "id": 3,
+            "image": "image(1).jpeg",
+            "title": "Book3",
+            "price": 499.99
+        },
+        {
+            "id": 4,
+            "image": "image(1).jpeg",
+            "title": "Book4",
+            "price": 600
+        },
+        {
+            "id": 6,
+            "image": "image(1).jpeg",
+            "title": "Book5",
+            "price": 299.99
+        },
+        {
+            "id": 8,
+            "image": "image(1).jpeg",
+            "title": "Book6",
+            "price": 550
+        },
+        {
+            "id": 9,
+            "image": "bag(1).jpeg",
+            "title": "Book7",
+            "price": 900.99
+        },
+        {
+            "id": 10,
+            "image": "image(1).jpeg",
+            "title": "Book8",
+            "price": 1600.99
+        } 
+    ]
+}

@@ -1,0 +1,52 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "image": "image(1).jpeg",
+            "title": "1bag",
+            "price": 600
+        },
+        {
+            "id": 2,
+            "image": "image(1).jpeg",
+            "title": "2 bag",
+            "price": 99.99
+        },
+        {
+            "id": 3,
+            "image": "image(1).jpeg",
+            "title": "Bag3",
+            "price": 499.99
+        },
+        {
+            "id": 4,
+            "image": "image(1).jpeg",
+            "title": "bag 4",
+            "price": 600
+        },
+        {
+            "id": 6,
+            "image": "image(1).jpeg",
+            "title": "bag 5",
+            "price": 49.99
+        },
+        {
+            "id": 8,
+            "image": "image(1).jpeg",
+            "title": "bag",
+            "price": 550
+        },
+        {
+            "id": 9,
+            "image": "bag(1).jpeg",
+            "title": "bag 6",
+            "price": 900.99
+        },
+        {
+            "id": 10,
+            "image": "image(1).jpeg",
+            "title": "bag 7",
+            "price": 1600.99
+        } 
+    ]
+}
